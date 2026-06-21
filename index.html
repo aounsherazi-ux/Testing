@@ -1,0 +1,199 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="./src/output.css" rel="stylesheet">
+  <style>
+    .overlay{
+      width: 100%;
+      min-height: 100vh;
+      background-color: black;
+      opacity: 0.4;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="w-[90%] mx-auto overflow-hidden">
+    <!-- Upper Header -->
+    <div class="flex relative justify-between md:justify-center items-center py-4">
+      <h1 class="text-sm text-gray-700 font-semibold -z-50 md:text-center md:text-3xl md:font-semibold">THE CREATIVE80 ROOM</h1>
+      <div class="flex absolute right-0 space-x-5 md:hidden">
+        <div class="relative flex items-center">
+          <input class="bg-white z-10 shrink border border-dotted p-1.5 hidden" id="inputBox" type="text" placeholder="search...">
+          <div class="absolute z-20 right-2 text-[1.5rem] cursor-pointer transform rotateZ(-40deg) inline-block" id="searchBar">&#9906;</div>
+        </div>
+        <div class=" text-[1.5rem] cursor-pointer px-2 py-0.5 rounded-sm bg-blue-400 text-white" id="menuIcon">&#9776;</div>
+      </div>
+    </div>
+
+    <br>
+    <!-- Large Screen Menu -->
+    <nav class="justify-between hidden md:flex">
+      <ul class="flex gap-6 flex-wrap">
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Film</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Home</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Advertising</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Photography</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Digital</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Podcasts</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">About</a></li>
+        <li class=" py-1"><a href="" class="text-gray-700 text-[17px]">Contact</a></li>
+      </ul>
+      <div class="flex gap-4">
+        <div class="relative flex items-center">
+          <input class="bg-white z-10 shrink border border-dotted p-1.5 hidden" id="inputBox2" type="text" placeholder="search...">
+          <div class="absolute z-20 right-2 text-[1.5rem] cursor-pointer transform rotateZ(-40deg) inline-block" id="searchBar2">&#9906;</div>
+      </div>
+      <button class="bg-red-700 text-white px-5 inline h-fit py-2 cursor-pointer">SUBSCRIBE</button>
+      </div>
+    </nav>
+
+    <div class="" id="Overlay"></div>
+
+    <!-- Mobile Menu -->
+    <div class="min-h-screen flex flex-col transition-[1s] gap-2 bg-white w-[80%] fixed top-0 right-[-80%] z-100" id="mobileMenu">
+      <div id="cross" class="cursor-pointer inline p-2 self-end mr-4 mt-4">&#9932;</div>
+      <ul>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Home</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Film</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Advertising</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Photography</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Digital</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Podcasts</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">About</a></li>
+        <li class="border-b border-gray-400 py-4"><a href="" class="text-gray-500 block pl-5">Contact</a></li>
+      </ul>
+      <button class="bg-red-700 text-white p-4 rounded-xl self-start m-6 cursor-pointer">SUBSCRIBE</button>
+    </div>
+  </header>
+
+  <main class="py-14 w-[90%] mx-auto space-y-24">
+
+    <section class="space-y-10">
+      <div class="space-y-5 md:flex">
+        <div class="space-y-5 md:space-y-10 flex flex-col md:pr-4">
+          <h3 class="text-sm font-bold">Help and support the creative community</h3>
+          <h1 class="text-5xl font-extrabold md:text-7xl">We are Creative80</h1>
+          <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem neque in maiores dolores.</p>
+          <button class="self-start bg-sky-600 text-white px-8 py-2 rounded-sm cursor-pointer">READ ARTICLES</button>
+          <div class="self-end md:self-start">
+            <img src="images/dotted-pattern.png" alt="">
+          </div>
+        </div>
+        <div>
+          <img class="rounded-2xl w-full" src="images/home-hero-img-768x874.jpg" alt="">
+        </div>
+      </div>
+
+      <div class="p-10 rounded-2xl space-y-5 text-center mt-5 shadow-2xl ">
+        <h2 class="text-2xl font-bold">Subscribe to our Newsletter</h2>
+        <p class="text-gray-500">Elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+        <input class="p-3 rounded-sm border border-gray-500 w-[90%] md:max-w-125" type="text" placeholder="Email Address"> <br>
+        <button class="bg-sky-600 mb-3 text-white px-8 py-3 rounded-sm cursor-pointer w-[90%] md:max-w-125">SUBSCRIBE</button>
+      </div>
+    </section>
+
+    <section class="space-y-18">
+      <h1 class="py-5 text-4xl font-extrabold text-center">Popular Categories</h1>
+      <div class="flex flex-col gap-5 lg:flex-row lg:flex-wrap lg:justify-center">
+        <div class="lg:basis-[24%]">
+          <div class="relative">
+            <img class="rounded-2xl w-full" src="images/design-category.jpg" alt="">
+            <h2 class="absolute left-8 bottom-8 text-3xl font-bold z-50 text-white ">Design</h2>
+            <div class="w-full h-full bg-black absolute top-0 opacity-50 rounded-2xl"></div>
+          </div>
+        </div>
+        <div class="lg:basis-[24%]">
+          <div class="relative">
+            <img class="rounded-2xl w-full" src="images/advertising-category.jpg" alt="">
+            <h2 class="absolute left-8 bottom-8 text-3xl font-bold z-50 text-white ">Advertising</h2>
+            <div class="w-full h-full bg-black absolute top-0 opacity-50 rounded-2xl"></div>
+          </div>
+        </div>
+        <div class="lg:basis-[24%]">
+          <div class="relative">
+            <img class="rounded-2xl w-full" src="images/photography-category.jpg" alt="">
+            <h2 class="absolute left-8 bottom-8 text-3xl font-bold z-50 text-white ">Photography</h2>
+            <div class="w-full h-full bg-black absolute top-0 opacity-50 rounded-2xl"></div>
+          </div>
+        </div>
+        <div class="lg:basis-[24%]">
+          <div class="relative">
+            <img class="rounded-2xl w-full" src="images/film-category.jpg" alt="">
+            <h2 class="absolute left-8 bottom-8 text-3xl font-bold z-50 text-white ">Film</h2>
+            <div class="w-full h-full bg-black absolute top-0 opacity-50 rounded-2xl"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="">
+      <h1 class="text-4xl font-extrabold text-center pb-10">The Creative80 Room Podcasts</h1>
+      <div class="space-y-7 md:grid grid-cols-2 md:space-y-0 md:gap-5 lg:grid-cols-3 xl:grid-cols-4">
+        <div class="flex flex-col justify-between space-y-5 p-6 rounded-xl  w-fit shadow-xl hover:scale-110 transition-all bg-[#f7f9fb] bg-[url(/images/podcast-04.png)] bg-no-repeat bg-top-right">
+          <h2 class="text-blue-600  text-xl font-bold">Jennifer <br> Oliver</h2>
+          <p class="">Episode 50</p>
+          <p class="font-bold">Karine Bramer and all the magna aliqua ut enim ad minim veniam quis ullamco</p>
+          <div class="text-3xl text-white bg-blue-500 w-16 h-16 rounded-full flex justify-center items-center cursor-pointer"> &#11208; </div>
+        </div>
+        <div class="flex flex-col justify-between space-y-5 p-6 rounded-xl  shadow-xl hover:scale-110 transition-all bg-[#f7f9fb] bg-[url(/images/podcast-04.png)] bg-no-repeat bg-top-right">
+          <h2 class="text-blue-600  text-xl font-bold">Larae <br> Sousa</h2>
+          <p class="">Episode 49</p>
+          <p class="font-bold">Karine Bramer and all the magna aliqua ut enim ad minim veniam quis ullamco</p>
+          <div class="text-3xl text-white bg-blue-500 w-16 h-16 rounded-full flex justify-center items-center cursor-pointer"> &#11208; </div>
+        </div>
+        <div class="flex flex-col justify-between space-y-5 p-6 rounded-xl  shadow-xl hover:scale-110 transition-all bg-[#f7f9fb] bg-[url(/images/podcast-04.png)] bg-no-repeat bg-top-right">
+          <h2 class="text-blue-600  text-xl font-bold">Karine <br> Bramer</h2>
+          <p class="">Episode 48</p>
+          <p class="font-bold">Karine Bramer and all the magna aliqua ut enim ad minim veniam quis ullamco</p>
+          <div class="text-3xl text-white bg-blue-500 w-16 h-16 rounded-full flex justify-center items-center cursor-pointer"> &#11208; </div>
+        </div>
+        <div class="flex flex-col justify-between rounded-xl shadow-xl  hover:scale-110 transition-all bg-origin-border">
+          <img class="rounded-xl w-full h-auto" src="images/tall-ad-01.jpg" alt="">
+        </div>
+      </div>
+    </section>
+  </main>
+  <header class="bg-[#f7f9fb]">
+
+    <!-- Upper -->
+    <div class="space-y-8 border-t border-b border-gray-300 py-8 flex flex-col justify-center lg:flex-row lg:justify-evenly">
+      <ul class="text-center self-center md:flex w-fit md:gap-2.5">
+        <li class="p-1"><a class="text-center " href="">Design</a></li>
+        <li class="p-1"><a class="text-center " href="">Film</a></li>
+        <li class="p-1"><a class="text-center " href="">Advertising</a></li>
+        <li class="p-1"><a class="text-center " href="">Photography</a></li>
+        <li class="p-1"><a class="text-center " href="">Digital</a></li>
+        <li class="p-1"><a class="text-center " href="">Podcasts</a></li>
+        <li class="p-1"><a class="text-center " href="">About</a></li>
+        <li class="p-1"><a class="text-center " href="">Contact</a></li>
+      </ul>
+      <div class="flex flex-wrap gap-3 justify-center">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+    </div>
+    <!-- Middle -->
+    <div class="flex flex-col border-b border-gray-300 justify-center items-center gap-5 py-11">
+      <h1 class="text-xl font-bold text-center">Sign up to receive email updates, fresh news and more!</h1>
+      <div class="flex flex-wrap justify-center gap-3">
+        <input class="border max-w-100 inline-block border-gray-400 p-2 rounded-sm" type="text" placeholder="Email Address">
+        <button class="bg-blue-400 text-white rounded-sm py-2 px-4">SUBSCRIBE</button>
+      </div>
+    </div>
+    <!-- Lower -->
+    <div class="py-6">
+      <p class="text-gray-600 text-center">Copyright © 2026 Creative Blog | Powered by Creative Blog</p>
+    </div>
+
+  </header>
+  <script src="main.js"></script>
+</body>
+</html>
